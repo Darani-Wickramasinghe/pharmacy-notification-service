@@ -38,3 +38,6 @@ build/
 application-local.properties
 application-secret.properties
 
+
+app.jar
+*.zip
